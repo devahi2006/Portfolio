@@ -31,7 +31,7 @@ export const projects = [
     tags: ['React.js', 'JavaScript', 'CSS', 'React Router'],
     github: 'https://github.com/devahi2006/wecare-healthcare',
     live: 'https://wecare-healthcare.vercel.app/',
-    image: '/screenshots/wecare.png',
+    image: '/Screenshots/wecare.png',
   },
   {
     id: 'drowsiness',
